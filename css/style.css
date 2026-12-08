@@ -1,0 +1,1129 @@
+/* =====================================================
+   GORÉE EXPRESS — IDENTITÉ VISUELLE SAMARÉSERVATION
+   Bleu marine • Bleu clair • Blanc • Gris • Or
+   Responsive, moderne et animé
+   ===================================================== */
+
+:root {
+    --bleu-marine: #173653;
+    --bleu-profond: #10283f;
+    --bleu: #28658c;
+    --bleu-clair: #eaf2f8;
+    --bleu-pale: #f5f8fb;
+    --blanc: #ffffff;
+    --gris: #64748b;
+    --gris-clair: #e2e8f0;
+    --gris-fond: #f3f6f9;
+    --or: #d4af62;
+    --or-clair: #f8efd9;
+    --vert: #168568;
+    --vert-clair: #e6f6ef;
+    --rouge: #c24141;
+    --rouge-clair: #fff0f0;
+    --ombre: 0 12px 35px rgba(23, 54, 83, 0.08);
+    --ombre-hover: 0 18px 42px rgba(23, 54, 83, 0.15);
+    --rayon: 16px;
+    --transition: 0.25s ease;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: var(--bleu-profond);
+    background:
+        radial-gradient(ellipse at top right, rgba(212, 175, 98, 0.09), transparent 35%),
+        linear-gradient(180deg, #f7f9fc 0%, #edf3f8 100%);
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+body,
+input,
+select,
+textarea,
+button {
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+    font-size: 1rem;
+}
+
+button,
+a,
+input,
+select,
+textarea {
+    -webkit-tap-highlight-color: transparent;
+}
+
+button,
+.bouton {
+    cursor: pointer;
+}
+
+button:disabled {
+    cursor: not-allowed;
+    opacity: 0.55;
+}
+
+/* ==================== EN-TÊTE ==================== */
+
+.entete {
+    position: relative;
+    z-index: 5;
+    color: var(--blanc);
+    background: linear-gradient(
+        120deg,
+        var(--bleu-profond),
+        var(--bleu-marine) 65%,
+        #245779
+    );
+    border-bottom: 3px solid var(--or);
+    box-shadow: 0 5px 22px rgba(16, 40, 63, 0.14);
+}
+
+.entete-contenu {
+    width: min(1180px, calc(100% - 40px));
+    min-height: 88px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 14px 0;
+}
+
+.logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 13px;
+    min-width: 0;
+}
+
+.logo-icone {
+    width: 49px;
+    height: 49px;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    color: var(--bleu-marine);
+    background: linear-gradient(145deg, #fff, var(--or-clair));
+    border: 1px solid rgba(212, 175, 98, 0.7);
+    border-radius: 15px;
+    font-size: 25px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.logo h1 {
+    margin: 0;
+    color: var(--blanc);
+    font-size: clamp(20px, 3vw, 27px);
+    line-height: 1.2;
+    font-weight: 750;
+    letter-spacing: -0.5px;
+}
+
+.logo p {
+    margin: 5px 0 0;
+    color: #dce7f0;
+    font-size: 12px;
+}
+
+.badge-securite {
+    padding: 9px 15px;
+    color: #fff6df;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(212, 175, 98, 0.65);
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 650;
+    white-space: nowrap;
+}
+
+/* ==================== CONTENU PRINCIPAL ==================== */
+
+.conteneur {
+    width: min(1180px, calc(100% - 40px));
+    margin: 0 auto;
+    padding: 34px 0 50px;
+}
+
+.introduction {
+    position: relative;
+    overflow: hidden;
+    margin-bottom: 27px;
+    padding: clamp(25px, 5vw, 46px);
+    color: var(--blanc);
+    background: linear-gradient(120deg, #173653, #245779);
+    border: 1px solid rgba(212, 175, 98, 0.5);
+    border-radius: 23px;
+    box-shadow: var(--ombre);
+    animation: apparition 0.65s ease both;
+}
+
+.introduction::before {
+    content: "";
+    position: absolute;
+    width: 240px;
+    height: 240px;
+    top: -130px;
+    right: -55px;
+    border: 1px solid rgba(212, 175, 98, 0.4);
+    border-radius: 50%;
+    box-shadow:
+        0 0 0 25px rgba(255, 255, 255, 0.025),
+        0 0 0 50px rgba(255, 255, 255, 0.025);
+    pointer-events: none;
+}
+
+.surtitre {
+    display: inline-block;
+    margin-bottom: 9px;
+    color: #f1dca9;
+    font-size: 12px;
+    font-weight: 750;
+    letter-spacing: 1.7px;
+    text-transform: uppercase;
+}
+
+.introduction h2 {
+    position: relative;
+    margin: 0 0 10px;
+    color: var(--blanc);
+    font-size: clamp(27px, 4vw, 39px);
+    line-height: 1.2;
+    letter-spacing: -0.8px;
+}
+
+.introduction p {
+    position: relative;
+    max-width: 650px;
+    margin: 0;
+    color: #e1ebf4;
+    font-size: 15px;
+}
+
+/* ==================== CARTES ==================== */
+
+.carte {
+    min-width: 0;
+    padding: 24px;
+    background: var(--blanc);
+    border: 1px solid #e3eaf1;
+    border-radius: var(--rayon);
+    box-shadow: var(--ombre);
+    animation: apparition 0.55s ease both;
+}
+
+.carte h3 {
+    color: var(--bleu-marine);
+}
+
+.carte-titre {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 23px;
+}
+
+.carte-titre h3 {
+    margin: 0;
+    font-size: 19px;
+}
+
+.carte-titre p {
+    margin: 4px 0 0;
+    color: var(--gris);
+    font-size: 13px;
+}
+
+.carte-icone {
+    width: 47px;
+    height: 47px;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    color: var(--bleu-marine);
+    background: var(--bleu-clair);
+    border: 1px solid #d8e5f0;
+    border-radius: 13px;
+    font-size: 21px;
+}
+
+/* ==================== FORMULAIRES ==================== */
+
+form {
+    width: 100%;
+}
+
+.ligne-formulaire {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.groupe {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    min-width: 0;
+    margin-bottom: 17px;
+}
+
+.groupe label,
+label {
+    color: var(--bleu-marine);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    min-width: 0;
+    min-height: 47px;
+    padding: 11px 13px;
+    color: var(--bleu-profond);
+    background: #fbfdff;
+    border: 1px solid #d6e0e9;
+    border-radius: 10px;
+    outline: none;
+    transition:
+        border-color var(--transition),
+        box-shadow var(--transition),
+        background var(--transition);
+}
+
+textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #94a3b8;
+}
+
+input:hover,
+select:hover,
+textarea:hover {
+    border-color: #a9bfd2;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    background: var(--blanc);
+    border-color: var(--bleu);
+    box-shadow: 0 0 0 4px rgba(40, 101, 140, 0.11);
+}
+
+input[type="checkbox"],
+input[type="radio"] {
+    width: auto;
+    min-height: auto;
+    accent-color: var(--bleu-marine);
+}
+
+input[type="date"] {
+    cursor: pointer;
+}
+
+/* ==================== BOUTONS ==================== */
+
+.bouton {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    min-height: 47px;
+    padding: 12px 20px;
+    color: var(--blanc);
+    background: linear-gradient(120deg, var(--bleu-marine), #285c7e);
+    border: 1px solid transparent;
+    border-radius: 10px;
+    box-shadow: 0 5px 13px rgba(23, 54, 83, 0.12);
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 1.35;
+    text-align: center;
+    transition:
+        transform var(--transition),
+        box-shadow var(--transition),
+        background var(--transition);
+}
+
+form > .bouton {
+    width: 100%;
+}
+
+.bouton:hover:not(:disabled) {
+    transform: translateY(-2px);
+    background: linear-gradient(120deg, #10283f, #173653);
+    box-shadow: 0 9px 20px rgba(23, 54, 83, 0.22);
+}
+
+.bouton:active:not(:disabled) {
+    transform: translateY(0);
+}
+
+.bouton:focus-visible,
+a:focus-visible {
+    outline: 3px solid var(--or);
+    outline-offset: 3px;
+}
+
+.lien-bouton {
+    width: 100%;
+    margin-top: 19px;
+    border-top: 2px solid var(--or);
+}
+
+.bouton-secondaire {
+    color: var(--bleu-marine);
+    background: var(--bleu-clair);
+    border-color: #d6e4ef;
+    box-shadow: none;
+}
+
+.bouton-secondaire:hover:not(:disabled) {
+    color: var(--blanc);
+    background: var(--bleu);
+}
+
+.bouton-danger {
+    background: var(--rouge);
+}
+
+.bouton-danger:hover:not(:disabled) {
+    background: #9f3030;
+}
+
+/* ==================== MESSAGES ==================== */
+
+.message {
+    margin: 0 0 20px;
+    padding: 14px 17px;
+    border-radius: 10px;
+    font-size: 14px;
+    animation: apparition 0.35s ease both;
+}
+
+.message-erreur {
+    color: #9f3030;
+    background: var(--rouge-clair);
+    border: 1px solid #f1caca;
+}
+
+.message-succes {
+    color: #116849;
+    background: var(--vert-clair);
+    border: 1px solid #b9e8d3;
+}
+
+.message-info {
+    color: var(--bleu-marine);
+    background: var(--bleu-clair);
+    border: 1px solid #d4e4f2;
+}
+
+/* ==================== TITRES DE SECTION ==================== */
+
+.section-traversees {
+    margin-top: 37px;
+}
+
+.section-entete {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 19px;
+}
+
+.section-entete h2 {
+    margin: 0;
+    color: var(--bleu-marine);
+    font-size: clamp(21px, 3vw, 27px);
+    letter-spacing: -0.5px;
+}
+
+.section-entete p {
+    margin: 5px 0 0;
+    color: var(--gris);
+    font-size: 13px;
+}
+
+.compteur {
+    flex-shrink: 0;
+    padding: 8px 12px;
+    color: var(--bleu-marine);
+    background: var(--bleu-clair);
+    border: 1px solid #d7e5f0;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 750;
+}
+
+/* ==================== LISTE DES TRAVERSÉES ==================== */
+
+.liste-traversees {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    align-items: start;
+}
+
+.carte-traversee {
+    position: relative;
+    overflow: hidden;
+    padding: 23px;
+    border-top: 3px solid var(--or);
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.carte-traversee:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--ombre-hover);
+    border-top-color: var(--bleu);
+}
+
+.carte-traversee:nth-child(2n) {
+    animation-delay: 0.08s;
+}
+
+.carte-traversee:nth-child(3n) {
+    animation-delay: 0.14s;
+}
+
+.traversee-haut {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 22px;
+}
+
+.nom-bateau {
+    color: var(--bleu-marine);
+    font-size: 14px;
+    font-weight: 750;
+}
+
+.statut {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px 11px;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: 750;
+}
+
+.statut-valide {
+    color: #116849;
+    background: var(--vert-clair);
+    border: 1px solid #c9eadb;
+}
+
+.statut-annule {
+    color: #9f3030;
+    background: var(--rouge-clair);
+    border: 1px solid #f1cccc;
+}
+
+/* ==================== TRAJET ==================== */
+
+.trajet {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    align-items: center;
+    gap: 12px;
+    padding: 19px 15px;
+    background: linear-gradient(120deg, #f5f8fb, #edf4fa);
+    border: 1px solid #e2eaf2;
+    border-radius: 13px;
+}
+
+.trajet > div:last-child {
+    text-align: right;
+}
+
+.ville-petit {
+    margin-bottom: 5px;
+    color: var(--gris);
+    font-size: 11px;
+    font-weight: 650;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.ville-nom {
+    color: var(--bleu-marine);
+    font-size: clamp(15px, 2vw, 19px);
+    font-weight: 800;
+    overflow-wrap: anywhere;
+}
+
+.heure {
+    display: inline-block;
+    margin-top: 5px;
+    color: var(--bleu);
+    font-size: 15px;
+}
+
+.fleche-trajet {
+    display: grid;
+    place-items: center;
+    width: 37px;
+    height: 37px;
+    color: var(--bleu-marine);
+    background: var(--blanc);
+    border: 1px solid #dbe6ef;
+    border-radius: 50%;
+    font-size: 17px;
+    transition:
+        color var(--transition),
+        background var(--transition),
+        transform var(--transition);
+}
+
+.carte-traversee:hover .fleche-trajet {
+    color: var(--bleu-marine);
+    background: var(--or-clair);
+    transform: translateX(3px);
+}
+
+/* ==================== PLACES DISPONIBLES ==================== */
+
+.places-info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 18px 0 10px;
+    color: var(--gris);
+    font-size: 12px;
+}
+
+.places-info strong {
+    color: var(--bleu-marine);
+    font-size: 12px;
+}
+
+.barre-places {
+    height: 7px;
+    overflow: hidden;
+    background: #e8eef4;
+    border-radius: 30px;
+}
+
+.barre-places > div {
+    height: 100%;
+    background: linear-gradient(90deg, var(--bleu), var(--or));
+    border-radius: inherit;
+    transition: width 0.6s ease;
+}
+
+/* ==================== TABLEAU DES TARIFS ==================== */
+
+.tarifs-traversee {
+    margin-top: 23px;
+    padding: 17px;
+    background: #fbfcfe;
+    border: 1px solid #e0e7ef;
+    border-radius: 13px;
+}
+
+.tarifs-traversee h3 {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin: 0;
+    font-size: 16px;
+}
+
+.tarifs-traversee h3::before {
+    content: "";
+    display: inline-block;
+    width: 4px;
+    height: 19px;
+    background: var(--or);
+    border-radius: 5px;
+}
+
+.tarifs-description {
+    margin: 5px 0 14px;
+    color: var(--gris);
+    font-size: 12px;
+}
+
+.table-tarifs-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid #e0e7ef;
+    border-radius: 9px;
+}
+
+.table-tarifs {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--blanc);
+    font-size: 12px;
+}
+
+.table-tarifs th {
+    padding: 11px 9px;
+    color: var(--blanc);
+    background: var(--bleu-marine);
+    border-bottom: 2px solid var(--or);
+    font-size: 11px;
+    text-align: left;
+    white-space: normal;
+}
+
+.table-tarifs td {
+    padding: 11px 9px;
+    color: #435469;
+    border-bottom: 1px solid #e8edf2;
+    vertical-align: middle;
+}
+
+.table-tarifs th:not(:first-child),
+.table-tarifs td:not(:first-child) {
+    text-align: right;
+    white-space: nowrap;
+}
+
+.table-tarifs tbody tr:nth-child(even) {
+    background: #f4f7fa;
+}
+
+.table-tarifs tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+.table-tarifs tbody tr:hover {
+    background: var(--or-clair);
+}
+
+.table-tarifs td:nth-child(2),
+.table-tarifs td:nth-child(3) {
+    color: var(--bleu-marine);
+    font-weight: 750;
+}
+
+/* ==================== ÉTAT VIDE ==================== */
+
+.billet-vide {
+    padding: 40px 24px;
+    text-align: center;
+}
+
+.illustration {
+    margin-bottom: 12px;
+    font-size: 42px;
+}
+
+.billet-vide h3 {
+    margin: 0 0 7px;
+    font-size: 20px;
+}
+
+.billet-vide p {
+    max-width: 490px;
+    margin: auto;
+    color: var(--gris);
+    font-size: 14px;
+}
+
+/* ==================== INFORMATIONS ==================== */
+
+.informations {
+    margin-top: 28px;
+}
+
+.informations > h3 {
+    margin: 0 0 21px;
+    font-size: 19px;
+}
+
+.ligne-informations {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 17px;
+}
+
+.ligne-informations > div {
+    padding: 18px;
+    background: var(--bleu-pale);
+    border: 1px solid #e3eaf1;
+    border-radius: 12px;
+    transition:
+        background var(--transition),
+        transform var(--transition),
+        border-color var(--transition);
+}
+
+.ligne-informations > div:hover {
+    transform: translateY(-3px);
+    background: var(--bleu-clair);
+    border-color: #c8dbe9;
+}
+
+.ligne-informations strong {
+    display: block;
+    color: var(--bleu-marine);
+    font-size: 14px;
+}
+
+.ligne-informations p {
+    margin: 6px 0 0;
+    color: var(--gris);
+    font-size: 12px;
+}
+
+/* ==================== BILLET ET REÇU ==================== */
+
+.billet,
+.recu,
+.carte-billet,
+.carte-recu {
+    overflow: hidden;
+    background: var(--blanc);
+    border: 1px solid #dfe7ef;
+    border-radius: var(--rayon);
+    box-shadow: var(--ombre);
+}
+
+.billet-entete,
+.recu-entete {
+    padding: 22px;
+    color: var(--blanc);
+    background: linear-gradient(120deg, var(--bleu-profond), var(--bleu-marine));
+    border-bottom: 3px solid var(--or);
+}
+
+.reference,
+.reference-billet,
+.numero-billet {
+    color: var(--bleu);
+    font-weight: 750;
+    overflow-wrap: anywhere;
+}
+
+.qr-code,
+.qrcode {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 18px auto;
+    padding: 10px;
+    background: var(--blanc);
+    border: 1px solid var(--gris-clair);
+    border-radius: 10px;
+}
+
+.details-billet,
+.details-recu {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    padding: 22px;
+}
+
+.details-billet > div,
+.details-recu > div {
+    padding: 12px;
+    background: var(--bleu-pale);
+    border-radius: 9px;
+}
+
+.details-billet small,
+.details-recu small {
+    display: block;
+    margin-bottom: 4px;
+    color: var(--gris);
+    font-size: 11px;
+}
+
+.details-billet strong,
+.details-recu strong {
+    color: var(--bleu-marine);
+    overflow-wrap: anywhere;
+}
+
+/* ==================== TABLEAUX GÉNÉRAUX ==================== */
+
+table:not(.table-tarifs) {
+    max-width: 100%;
+    border-collapse: collapse;
+}
+
+table:not(.table-tarifs) th {
+    color: var(--blanc);
+    background: var(--bleu-marine);
+}
+
+table:not(.table-tarifs) th,
+table:not(.table-tarifs) td {
+    padding: 12px;
+    border: 1px solid #e0e7ef;
+    text-align: left;
+}
+
+table:not(.table-tarifs) tbody tr:nth-child(even) {
+    background: #f4f7fa;
+}
+
+/* ==================== PIED DE PAGE ==================== */
+
+.pied-page {
+    margin-top: 15px;
+    padding: 28px 20px;
+    color: #dce7f0;
+    background: var(--bleu-profond);
+    border-top: 3px solid var(--or);
+    text-align: center;
+}
+
+.pied-page p {
+    margin: 4px 0;
+    font-size: 12px;
+}
+
+.pied-page strong {
+    color: var(--blanc);
+    font-size: 14px;
+}
+
+/* ==================== ANIMATIONS ==================== */
+
+@keyframes apparition {
+    from {
+        opacity: 0;
+        transform: translateY(14px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes apparitionDouce {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* ==================== RESPONSIVE ==================== */
+
+@media (min-width: 1400px) {
+    .conteneur,
+    .entete-contenu {
+        width: min(1240px, calc(100% - 60px));
+    }
+}
+
+@media (max-width: 900px) {
+    .liste-traversees {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .carte-traversee {
+        max-width: 700px;
+        width: 100%;
+        margin-inline: auto;
+    }
+
+    .ligne-informations {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .entete-contenu {
+        width: calc(100% - 28px);
+        min-height: 75px;
+        gap: 10px;
+    }
+
+    .logo {
+        gap: 9px;
+    }
+
+    .logo-icone {
+        width: 41px;
+        height: 41px;
+        border-radius: 12px;
+        font-size: 21px;
+    }
+
+    .logo h1 {
+        font-size: 19px;
+    }
+
+    .logo p {
+        max-width: 190px;
+        font-size: 10px;
+    }
+
+    .badge-securite {
+        padding: 7px 9px;
+        font-size: 10px;
+    }
+
+    .conteneur {
+        width: calc(100% - 24px);
+        padding-top: 22px;
+        padding-bottom: 30px;
+    }
+
+    .introduction {
+        margin-bottom: 19px;
+        padding: 26px 21px;
+        border-radius: 17px;
+    }
+
+    .introduction h2 {
+        font-size: 27px;
+    }
+
+    .introduction p {
+        font-size: 13px;
+    }
+
+    .carte {
+        padding: 18px;
+        border-radius: 14px;
+    }
+
+    .carte-titre {
+        gap: 10px;
+    }
+
+    .carte-titre h3 {
+        font-size: 16px;
+    }
+
+    .ligne-formulaire {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 0;
+    }
+
+    .section-traversees {
+        margin-top: 28px;
+    }
+
+    .section-entete {
+        align-items: flex-start;
+    }
+
+    .section-entete h2 {
+        font-size: 21px;
+    }
+
+    .compteur {
+        font-size: 10px;
+    }
+
+    .carte-traversee {
+        padding: 16px;
+    }
+
+    .trajet {
+        gap: 7px;
+        padding: 14px 10px;
+    }
+
+    .ville-petit {
+        font-size: 9px;
+    }
+
+    .ville-nom {
+        font-size: 15px;
+    }
+
+    .heure {
+        font-size: 13px;
+    }
+
+    .fleche-trajet {
+        width: 30px;
+        height: 30px;
+        font-size: 14px;
+    }
+
+    .tarifs-traversee {
+        padding: 12px;
+    }
+
+    .tarifs-traversee h3 {
+        font-size: 15px;
+    }
+
+    .table-tarifs {
+        font-size: 11px;
+    }
+
+    .table-tarifs th,
+    .table-tarifs td {
+        padding: 9px 7px;
+    }
+
+    .table-tarifs th {
+        font-size: 10px;
+    }
+
+    .places-info {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .details-billet,
+    .details-recu {
+        grid-template-columns: minmax(0, 1fr);
+        padding: 15px;
+    }
+}
+
+/* Respecte les préférences d'accessibilité de l'utilisateur. */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
